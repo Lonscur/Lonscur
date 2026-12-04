@@ -19,6 +19,7 @@ Advanced **Systems Engineering student (6th semester completed, UPDS — Bolivia
 
 | Project | Stack | Focus / Problem Solved | Repository |
 | :--- | :--- | :--- | :--- |
+| **IT Support & Infrastructure Toolkit** | `PowerShell`, `Bash`, `Active Directory`, `TCP/IP`, `Linux` | Read-only L1 endpoint triage scripts & troubleshooting runbook | [Lonscur/it-support-toolkit](https://github.com/Lonscur/it-support-toolkit) |
 | **GarrasFitnessApp** | `C#`, `ASP.NET Core (.NET 10)`, `EF Core`, `MySQL`, `Swagger` | Gym management web app & REST API (members, plans, access control, payments, cash register) | [Lonscur/GarrasFitnessApp](https://github.com/Lonscur/GarrasFitnessApp) |
 | **DistribuidoraWeb** | `ASP.NET Core Razor Pages (.NET 10)`, `EF Core`, `PostgreSQL`, `Docker` | E-commerce & distribution management platform with containerized environment | [Lonscur/DistribuidoraWeb](https://github.com/Lonscur/DistribuidoraWeb) |
 | **Lab 01 — Rocky Linux Hardening** *(upcoming)* | `Rocky Linux`, `firewalld`, `SSH`, `PostgreSQL/MariaDB` | Server hardening, service auditing, and log monitoring lab | *In progress* |
@@ -43,6 +44,7 @@ Estudiante avanzado de **Ingeniería de Sistemas (6.º semestre completado en UP
 
 | Proyecto | Stack principal | Qué resuelve | Repositorio |
 | :--- | :--- | :--- | :--- |
+| **IT Support & Infrastructure Toolkit** | `PowerShell`, `Bash`, `Active Directory`, `TCP/IP`, `Linux` | Scripts de diagnóstico L1 de solo lectura y runbook de soporte | [Lonscur/it-support-toolkit](https://github.com/Lonscur/it-support-toolkit) |
 | **GarrasFitnessApp** | `C#`, `ASP.NET Core (.NET 10)`, `EF Core`, `MySQL`, `Swagger` | Sistema web y API REST para gestión de gimnasio (socios, planes, accesos, pagos y caja) | [Lonscur/GarrasFitnessApp](https://github.com/Lonscur/GarrasFitnessApp) |
 | **DistribuidoraWeb** | `ASP.NET Core Razor Pages (.NET 10)`, `EF Core`, `PostgreSQL`, `Docker` | Plataforma e-commerce y distribución con catálogo, pedidos y entorno dockerizado | [Lonscur/DistribuidoraWeb](https://github.com/Lonscur/DistribuidoraWeb) |
 | **Lab 01 — Hardening Rocky Linux** *(próximo)* | `Rocky Linux`, `firewalld`, `SSH`, `PostgreSQL/MariaDB` | Hardening de servidor Linux, auditoría básica de servicios y revisión de logs | *En preparación* |
